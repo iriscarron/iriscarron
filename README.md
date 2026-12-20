@@ -1,4 +1,4 @@
-# Hi, I'm Iris 👋
+# Hi, I'm Iris :)
 
 AI & Data Science student at ESIEE Paris, on exchange at Politecnico di Milano this semester.
 
