@@ -1,61 +1,22 @@
+# Hi, I'm Iris 👋
 
-# Hi, I'm Iris ! 👋
+AI & Data Science student at ESIEE Paris, on exchange at Politecnico di Milano this semester.
 
-Welcome to my GitHub!  
-I'm a Data & AI student at **ESIEE Paris (2024–2027)**, curious about how data, models, and intelligent systems can shape meaningful real-world applications.  
-I enjoy exploring new ideas, experimenting with ML and NLP, and taking on projects where engineering meets creativity.
+I mostly work on NLP, LLM agents and recommender systems. A lot of my repos are private (research, internship, ongoing competitions), so this page is emptier than my laptop.
 
----
+## Things I've worked on
 
-## About Me
+- **Domowatch**: a wristband that turns wrist gestures into infrared commands, for people with reduced mobility. Runs on an Arduino Nano. Published at IEEE ICIEA 2026 ([paper](https://doi.org/10.1109/ICIEA69691.2026.11760220)).
+- **Métaforte !**: metaphor detection in French text with BERT and LLMs, a research project with LISAA, AGORA and CY Transfer. Private for now.
+- **Recommender Systems Challenge** (Politecnico di Milano): code coming once the competition is over.
+- **ENS Challenge Data**: toxic gas identification from sensor data, 8th out of 238.
+- **Teach the Alien**: a game where kids teach a very literal alien robot how conversation works. Team project at Polimi.
+- **Road accident dashboard**: interactive Python dashboard on French accident data, made with Cleo Detrez ([repo](https://github.com/iriscarron/Projet_data)).
 
-- Studying data science, machine learning, and AI engineering at ESIEE Paris  
-- Currently developing skills in deep learning, NLP, and embedded intelligent systems  
-- Interested in research-oriented projects and interdisciplinary collaboration  
-- Learning more about MLOps, deployment, and scalable data workflows  
-- I enjoy designing interactive experiences and built a text-based adventure game as a school project  
+## Tools
 
----
+Python, PyTorch, scikit-learn, Hugging Face, SQL, C/C++, MATLAB, Arduino
 
-## Projects Overview
+## Say hi
 
-### **1. Dashboard Python – Accidentology in France**  
-A data-analysis project focusing on accidentology in France through an interactive Python dashboard.  
-Work included data preparation, exploratory analysis, visualization, and extracting actionable insights.
-
----
-
-### **2. Metafort Research Launchpad Project – ESIEE Paris & LISAA**  
-**With AGORA & CY Transfer (Nov. 2025 – Present)**  
-A 200-hour R&D project supervised by Université Gustave Eiffel.  
-**Goal:** Build an NLP pipeline using BERT/LLMs for the automatic detection of metaphors across multi-source text corpora.  
-Repository coming soon.
-
----
-
-### **3. First-Year Academic Project – Domowatch (2024–2025)**  
-**Embedded AI gesture-recognition system designed for people with reduced mobility**  
-- Built an edge-AI wristband converting seven natural wrist gestures (IMU/accelerometer) into IR commands  
-- Collected and cleaned 3,000 data samples  
-- Trained several ML models (MLP, LSTM, XGBoost, Gradient Boosting, ELM)  
-- Deployed the final model on Arduino Nano (TensorFlow Lite Micro + BLE hub)  
-- Designed a 3D-printed enclosure and created a web-based user manual
-Repository coming soon.
-
----
-
-### **4. Data Engineering Project**  
-Repository already created; project theme and content will be added soon.
-
----
-
-### **5. Text-Based Adventure Game**  
-A narrative, interactive school project exploring branching logic, simple game mechanics, and user-driven storytelling.
-Repository coming soon.
-
----
-
-## Contact  
-Feel free to reach out if you’d like to discuss AI, data projects, research collaborations, or anything related !
-
-
+[LinkedIn](https://www.linkedin.com/in/iris-carron)
